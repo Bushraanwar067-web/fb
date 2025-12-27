@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina Home | Premium Furniture</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .hero-gradient { background: linear-gradient(to right, #fdfbf7 0%, #ffffff 100%); }
+    </style>
+</head>
+<body class="bg-[#FCFAf7] text-stone-800">
+
+    <header class="fixed top-0 w-full z-50 bg-white/80 backdrop-blur-md border-b border-stone-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="text-2xl font-bold tracking-tighter text-stone-900">LUMINA<span class="text-amber-700">.</span></a>
+            
+            <nav class="hidden md:flex space-x-10 text-sm font-medium uppercase tracking-widest text-stone-500">
+                <a href="#home" class="hover:text-amber-700 transition">Collection</a>
+                <a href="#about" class="hover:text-amber-700 transition">Our Story</a>
+                <a href="#products" class="hover:text-amber-700 transition">Shop</a>
+                <a href="#contact" class="hover:text-amber-700 transition">Contact</a>
+            </nav>
+
+            <div class="flex items-center space-x-6 text-stone-700">
+                <button class="hover:text-amber-700"><i class="fa-solid fa-magnifying-glass"></i></button>
+                <button class="relative hover:text-amber-700">
+                    <i class="fa-solid fa-bag-shopping"></i>
+                    <span class="absolute -top-2 -right-2 bg-amber-700 text-white text-[10px] w-4 h-4 rounded-full flex items-center justify-center">2</span>
+                </button>
+                <button class="md:hidden text-2xl"><i class="fa-solid fa-bars-staggered"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <section id="home" class="pt-32 pb-20 hero-gradient">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+            <div class="space-y-8">
+                <span class="inline-block px-4 py-1 border border-amber-200 text-amber-800 text-xs font-bold tracking-widest uppercase rounded-full">New Season 2024</span>
+                <h1 class="text-5xl md:text-7xl font-light leading-tight text-stone-900">Artful living for <br><span class="font-bold italic">modern homes.</span></h1>
+                <p class="text-lg text-stone-500 max-w-md">Experience the perfect blend of minimalist aesthetics and superior comfort with our handcrafted furniture collection.</p>
+                <div class="flex space-x-4">
+                    <a href="#products" class="bg-stone-900 text-white px-8 py-4 rounded-sm hover:bg-amber-800 transition duration-300 font-medium uppercase text-xs tracking-widest">Shop Collection</a>
+                    <a href="#" class="border border-stone-200 px-8 py-4 rounded-sm hover:bg-stone-50 transition duration-300 font-medium uppercase text-xs tracking-widest">View Lookbook</a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="aspect-[4/5] bg-stone-200 overflow-hidden rounded-sm shadow-2xl">
+                    <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1000&auto=format&fit=crop" alt="Hero Image" class="w-full h-full object-cover">
+                </div>
+                <div class="absolute -bottom-6 -left-6 bg-white p-6 shadow-xl hidden lg:block max-w-xs">
+                    <p class="text-sm italic text-stone-400 text-center">"The chair is much more than just a piece of furniture; it's a personality."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 bg-white border-y border-stone-100">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8">
+            <div class="text-center space-y-2">
+                <h4 class="font-bold text-stone-900">Sustainably Sourced</h4>
+                <p class="text-xs text-stone-400 uppercase tracking-tighter">100% Solid Oak Wood</p>
+            </div>
+            <div class="text-center space-y-2 border-l border-stone-100">
+                <h4 class="font-bold text-stone-900">Expert Delivery</h4>
+                <p class="text-xs text-stone-400 uppercase tracking-tighter">Complimentary shipping</p>
+            </div>
+            <div class="text-center space-y-2 border-l border-stone-100">
+                <h4 class="font-bold text-stone-900">5 Year Warranty</h4>
+                <p class="text-xs text-stone-400 uppercase tracking-tighter">Quality guaranteed</p>
+            </div>
+            <div class="text-center space-y-2 border-l border-stone-100">
+                <h4 class="font-bold text-stone-900">Safe Payment</h4>
+                <p class="text-xs text-stone-400 uppercase tracking-tighter">Fully encrypted</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="products" class="py-24 max-w-7xl mx-auto px-6">
+        <div class="flex justify-between items-end mb-16">
+            <div>
+                <h2 class="text-3xl font-bold text-stone-900">Curated Essentials</h2>
+                <p class="text-stone-400">Timeless pieces for every corner of your home.</p>
+            </div>
+            <a href="#" class="text-sm font-bold border-b-2 border-amber-700 pb-1 hover:text-amber-700">Explore All</a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+            <div class="group cursor-pointer">
+                <div class="relative aspect-square bg-stone-100 overflow-hidden mb-6">
+                    <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    <button class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-white text-stone-900 px-6 py-3 text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-lg whitespace-nowrap">Quick Add +</button>
+                </div>
+                <h3 class="font-semibold text-lg text-stone-800">Velvet Lounge Chair</h3>
+                <p class="text-stone-500 font-medium">$840.00</p>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative aspect-square bg-stone-100 overflow-hidden mb-6">
+                    <img src="https://images.unsplash.com/photo-1581428982868-e410dd047a90?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    <button class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-white text-stone-900 px-6 py-3 text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-lg whitespace-nowrap">Quick Add +</button>
+                    <span class="absolute top-4 right-4 bg-stone-900 text-white text-[10px] px-3 py-1 uppercase tracking-widest">Sale</span>
+                </div>
+                <h3 class="font-semibold text-lg text-stone-800">Oak Dining Table</h3>
+                <p class="text-stone-500 font-medium">$1,200.00 <span class="text-stone-300 line-through ml-2 text-sm">$1,500</span></p>
+            </div>
+
+            <div class="group cursor-pointer">
+                <div class="relative aspect-square bg-stone-100 overflow-hidden mb-6">
+                    <img src="https://images.unsplash.com/photo-1554995207-c18c203602cb?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover group-hover:scale-105 transition duration-700">
+                    <button class="absolute bottom-4 left-1/2 -translate-x-1/2 bg-white text-stone-900 px-6 py-3 text-xs font-bold uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-all duration-300 shadow-lg whitespace-nowrap">Quick Add +</button>
+                </div>
+                <h3 class="font-semibold text-lg text-stone-800">Minimalist Floor Lamp</h3>
+                <p class="text-stone-500 font-medium">$290.00</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-stone-900 text-white py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 grid md:grid-cols-2 gap-20 items-center">
+            <div class="relative">
+                <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=1000&auto=format&fit=crop" class="w-full rounded-sm opacity-80" alt="Interior Design">
+                <div class="absolute -top-10 -right-10 w-40 h-40 border border-stone-700 rounded-full flex items-center justify-center animate-spin-slow">
+                    <span class="text-[10px] uppercase tracking-[0.3em] font-bold">Craftsmanship • Quality • Design •</span>
+                </div>
+            </div>
+            <div class="space-y-6">
+                <h2 class="text-4xl font-light">Crafting a <br><span class="font-bold">better world,</span> one room at a time.</h2>
+                <p class="text-stone-400 leading-loose">We believe that a well-designed home can improve your well-being. That’s why we partner with independent artisans to bring you furniture that is not only beautiful but also built to last for generations.</p>
+                <button class="flex items-center space-x-4 group">
+                    <span class="uppercase text-xs tracking-[0.3em] font-bold group-hover:text-amber-500 transition">Our Sustainability Promise</span>
+                    <i class="fa-solid fa-arrow-right-long group-hover:translate-x-2 transition"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-24 bg-white">
+        <div class="max-w-3xl mx-auto px-6 text-center space-y-8">
+            <h2 class="text-3xl font-bold text-stone-900">Stay in the loop</h2>
+            <p class="text-stone-500">Sign up for our newsletter to receive design tips, exclusive offers, and early access to new collections.</p>
+            <form class="flex flex-col md:flex-row gap-4">
+                <input type="email" placeholder="Your email address" class="flex-1 px-6 py-4 border border-stone-200 outline-none focus:border-stone-900 transition rounded-sm">
+                <button class="bg-stone-900 text-white px-10 py-4 uppercase text-xs font-bold tracking-widest hover:bg-amber-800 transition rounded-sm">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="bg-[#fcfaf7] border-t border-stone-100 pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-20">
+            <div class="space-y-6">
+                <a href="#" class="text-xl font-bold tracking-tighter text-stone-900">LUMINA<span class="text-amber-700">.</span></a>
+                <p class="text-sm text-stone-500">Curating the finest furniture for the modern minimalist home. Quality you can feel.</p>
+                <div class="flex space-x-6 text-stone-400">
+                    <a href="#" class="hover:text-stone-900 transition"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" class="hover:text-stone-900 transition"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#" class="hover:text-stone-900 transition"><i class="fa-brands fa-twitter"></i></a>
+                </div>
+            </div>
+            <div>
+                <h5 class="font-bold text-xs uppercase tracking-widest mb-6">Collections</h5>
+                <ul class="text-sm text-stone-500 space-y-4">
+                    <li><a href="#" class="hover:text-stone-900 transition">Living Room</a></li>
+                    <li><a href="#" class="hover:text-stone-900 transition">Dining</a></li>
+                    <li><a href="#" class="hover:text-stone-900 transition">Office</a></li>
+                    <li><a href="#" class="hover:text-stone-900 transition">Bedroom</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-xs uppercase tracking-widest mb-6">Support</h5>
+                <ul class="text-sm text-stone-500 space-y-4">
+                    <li><a href="#" class="hover:text-stone-900 transition">Shipping Policy</a></li>
+                    <li><a href="#" class="hover:text-stone-900 transition">Returns & Exchanges</a></li>
+                    <li><a href="#" class="hover:text-stone-900 transition">Care Guide</a></li>
+                    <li><a href="#" class="hover:text-stone-900 transition">FAQ</a></li>
+                </ul>
+            </div>
+            <div>
+                <h5 class="font-bold text-xs uppercase tracking-widest mb-6">Visit Our Atelier</h5>
+                <p class="text-sm text-stone-500 leading-relaxed">
+                    22nd Street, Design District<br>
+                    Karachi, Pakistan<br><br>
+                    Mon - Sat: 10am - 8pm
+                </p>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center pt-8 border-t border-stone-100 text-[10px] text-stone-400 uppercase tracking-[0.2em] font-bold">
+            <p>&copy; 2025 Lumina Home. All rights reserved.</p>
+            <div class="mt-4 md:mt-0 space-x-6">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
